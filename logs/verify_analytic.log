@@ -1,0 +1,40 @@
+[PASS] Elementary bound: 1 - x >= exp(-2x) on [0, 1/2] (min gap = 0.000e+00)
+[PASS] Elementary bound: (1 - x)^0.8 <= 1 - 0.8x on [0, 1] (min gap = 0.000e+00)
+[PASS] Constant bound: 2 * e^4 * 9600 < 2e6 (LHS = 1048284.48)
+[PASS] Identity: theta^0.9 = 1/2 (theta = 0.4629373561)
+[PASS] Dyadic bound: 2/theta < 4.4 (2/theta = 4.320239)
+[PASS] Colour budget: t + 2p + 1 < r for all r >= 6 (slope = 41/200 = 0.205)
+[PASS] Theorem 1 positive control [lam0_in_inc_range] (lam0=1e-60, R0=1e+55)
+[PASS] Theorem 1 positive control [t_le_s_over_4] (lam0=1e-60, R0=1e+55)
+[PASS] Theorem 1 positive control [h_le_0_2] (lam0=1e-60, R0=1e+55)
+[PASS] Theorem 1 positive control [R0_past_monotonicity] (lam0=1e-60, R0=1e+55)
+[PASS] Theorem 1 positive control [EZ_ge_1] (lam0=1e-60, R0=1e+55)
+[PASS] Theorem 1 positive control [q_ge_2_and_t_le_half_dv] (lam0=1e-60, R0=1e+55)
+[PASS] Theorem 1 positive control [step_frac_lt_1] (lam0=1e-60, R0=1e+55)
+[PASS] Theorem 1 positive control [small_r_covered_by_c0] (lam0=1e-60, R0=1e+55)
+[PASS] Decimal 80-digit check: E[Z] lower bound at R0 = 10^55 (>= 1 needed) (val = 9.411356)
+[PASS] Decimal 80-digit check: step fraction at R0 = 10^55 (val = 0.007404)
+[PASS] Decimal 80-digit check: 1/(R0 ln R0) >> c0 (ratio = 355331.85)
+[PASS] Grid check: E[Z] lower bound strictly increasing for r >= 10^55
+[PASS] Grid check: step fraction strictly decreasing for r >= 10^55
+[PASS] Grid check: h(lam) strictly increasing on (0, 1e-60] and <= 0.2 (h(1e-60) = 0.132962)
+[PASS] Theorem 2 positive control [mu_E_ge_64] (A=112, B=1, M=10)
+[PASS] Theorem 2 positive control [chebyshev_lt_0_25] (A=112, B=1, M=10)
+[PASS] Theorem 2 positive control [delta_gt_4M_logr] (A=112, B=1, M=10)
+[PASS] Theorem 2 positive control [base_lt_1] (A=112, B=1, M=10)
+[PASS] Theorem 2 positive control [exponent_positive_at_r2] (A=112, B=1, M=10)
+[PASS] Theorem 2 positive control [rho_decreasing_in_r] (A=112, B=1, M=10)
+[PASS] Theorem 2 positive control [rho_r2_lt_0_2] (A=112, B=1, M=10)
+[PASS] Theorem 2 positive control [geom_sum_lt_0_25] (A=112, B=1, M=10)
+[PASS] Upper bound leading constant (5/8) A^2 B = 7840 (C = 7840.0)
+[PASS] Theorem 2 union bound < 0.05 for all r in [2, 500] (max sum = 0.037887)
+[PASS] Regime 1 complete graph bound: binom(2r(k-2)+2, 2) <= 2 r^2 k^2 for r,k in [1..49]x[3..49]
+[PASS] Theorem 2 path factor: floor(k/2)*min(floor(k/2), ln r) >= (4/25)*k*min(k, ln r)
+[PASS] Negative control 6: factor 1/4 fails at k=5, r=1000 (lhs=4 < 0.25*25=6.25)
+[PASS] Negative control 1: lam0=1e-20 fails h(lam0) <= 0.2 (h(1e-20) = 489.633)
+[PASS] Negative control 2: R0=1e10 fails E[Z] >= 1
+[PASS] Negative control 3: A=100, B=1, M=10 fails delta > 4M log r
+[PASS] Negative control 4: x=0.9 violates 1 - x >= exp(-2x) (gap = -0.065299)
+[PASS] Negative control 5: M=2, B=1 fails e*B/M < 1
+
+Summary: 38 passed, 0 failed.
